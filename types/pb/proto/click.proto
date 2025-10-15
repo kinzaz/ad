@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package click;
+
+option go_package = "pb/gen/click;click";
+
+service ClickService {
+  rpc ProcessClick (ClickRequest) returns (ClickResponse);
+}
+
+message ClickRequest {
+  string ad_id = 1;
+  string user_id = 2;
+}
+
+message ClickResponse {
+  string status = 1;
+}

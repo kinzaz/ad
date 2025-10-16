@@ -1,0 +1,14 @@
+server:
+  grpc_port: 50051
+  enable_reflection: false
+  tls:
+    enabled: false
+    cert_file: "./certs/server.crt"
+    key_file: "./certs/server.key"
+
+logging:
+  level: "info"
+
+metrics:
+  enabled: true
+  port: 9090
